@@ -4,7 +4,7 @@
 
 # 💫 About Me:
 
-Data Analyst con más de dos años de experiencia en Reporting, análisis de KPIs y elaboración de dashboards para la toma de decisiones. Actualmente me especializo en Data Analytics mediante el bootcamp de Neoland, desarrollando proyectos con SQL, Python, Power BI, Tableau y Excel para el análisis, visualización y transformación de datos.
+Técnica de reporting con más de dos años de experiencia trabajando en el área de control de gestión con bases de datos, métricas, KPIs, utilizando herramientas como Excel, MicroStrategy, SAS. Para las tareas más repetitivas realizábamos automatizaciones por medio de macros o flujos en SAS, lo que permitía disminuir los tiempos de entrega para la operación. Recientemente culminé el bootcamp de Data Analytics en Neoland, donde actualicé mis conocimientos y sumé herramientas como SQL, Power BI, Python. 
 
  ⚡Experiencia: Diseño, seguimiento y análisis de KPIs e indicadores de negocio, garantizando la calidad y precisión de la información para la toma de decisiones. <br>🌱Enfoque técnico: Análisis, limpieza y transformación de datos mediante SQL, Excel, Python y herramientas de Business Intelligence para convertir la información en insights accionables.<br>🤝 Objetivo : Potenciar mis competencias en Data Analytics para automatizar procesos, mejorar la visualización de datos y seguir aportando valor estratégico a través del análisis.<br>
 
